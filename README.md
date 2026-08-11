@@ -9,9 +9,8 @@
 - ⚡ Fun fact: I love Minecraft and I have a channel about it.
   
 ## My favority soccer team is Flamengo!
-<p align="center">
+</p>
   <img loading="lazy" src="https://media.giphy.com/media/l2QDWFrDXLgF8fwFG/giphy.gif" width="200"/>
-  <img loading="lazy" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2pvbDh5OW1jcmo0NmVjMDdvdHh3M2gxM2c5b2NpOGxkaG4za2twYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/b3ObT1MKs8ZXlaTF5P/giphy.gif" width="200"/>
 </p>
 
 ## Technologies and Tools
@@ -30,7 +29,10 @@
 <a href="https://www.instagram.com/benja_coelho/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
 <a href="mailto:contato@benja.coelho16@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 <a href="https://discord.com/users/1267593056211701822?utm_source=chatgpt.com" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
-</a>   
+</a> 
 </div>
+
+<img loading="lazy" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnl2Y2QxdWZ1OHowcXNudzg1NGkzZmVpN3FudW13b3ZqZXFxMXZpMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tNOtXY4WIZSoP1cOmd/giphy.gif" width="200"/>
+ 
 
 
