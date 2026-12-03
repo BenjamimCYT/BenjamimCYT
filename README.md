@@ -1,38 +1,131 @@
-# 👋 Hello! Welcome to my Github profile.
- My name is Benjamim Coelho, i’m 15 years old; I’m from Rio de Janeiro but live in the interior of São Paulo, and I’m passionate about programming, cats, cars, and games! I’m an adventurer in the world of programming!
-# 
-- 🔭 I’m currently working on stream deck sofware.
-- 🌱 I’m currently learning Java, JavaScript, CSS and HTML.
-- 🤔 I’m looking for help with Alura, Claude, ChatGPT and Youtube video.
-- 💬 Ask me about Games and Minecraft.
-- 📫 How to reach me: Discord, Gmail and Instagram.
-- ⚡ Fun fact: I love Minecraft and I have a channel about it.
-  
-## My favority soccer team is Flamengo!
-</p>
-  <img loading="lazy" src="https://media.giphy.com/media/l2QDWFrDXLgF8fwFG/giphy.gif" width="200"/>
-</p>
-
-## Technologies and Tools
-<p>
-  <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" width="40" height="40"/>
-  <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
-  <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40"/>
-  <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/>
-  <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/>
-  <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/>
-</p>
-
-## Contacts
-<div>
-<a href="http://www.youtube.com/@B_Craft" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-<a href="https://www.instagram.com/benja_coelho/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href="mailto:contato@benja.coelho16@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://discord.com/users/1267593056211701822?utm_source=chatgpt.com" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
-</a> 
+<!-- ═══════════════════════════ BANNER (Light / Dark) ═══════════════════════════ -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:06141b,50:11212d,100:3B82F6&height=220&section=header&text=Benjamim%20Coelho&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Gamer%20%7C%20Content%20Creator&descAlignY=58&descSize=18&animation=fadeIn" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE,50:93C5FD,100:3B82F6&height=220&section=header&text=Benjamim%20Coelho&fontSize=56&fontColor=06141b&fontAlignY=38&desc=Developer%20%7C%20Gamer%20%7C%20Content%20Creator&descAlignY=58&descSize=18&animation=fadeIn" />
+    <img alt="Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:06141b,50:11212d,100:3B82F6&height=220&section=header&text=Benjamim%20Coelho&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" />
+  </picture>
 </div>
 
-<img loading="lazy" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnl2Y2QxdWZ1OHowcXNudzg1NGkzZmVpN3FudW13b3ZqZXFxMXZpMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tNOtXY4WIZSoP1cOmd/giphy.gif" width="200"/>
- 
+<!-- ═══════════════════════════ TITLE ═══════════════════════════ -->
+<h1 align="center">Hey there, I'm Benjamim Coelho <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32px" alt="wave" /></h1>
 
+<!-- ═══════════════════════════ TYPING ANIMATION ═══════════════════════════ -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=3B82F6&center=true&vCenter=true&repeat=true&width=620&height=50&lines=Adventurer+in+the+world+of+programming;Building+a+Stream+Deck+software;Learning+Java%2C+JavaScript%2C+HTML+%26+CSS;Minecraft+lover+%26+YouTuber+%F0%9F%8E%AE" alt="Typing SVG" />
+  </a>
+</p>
 
+<!-- ═══════════════════════════ BADGES ═══════════════════════════ -->
+<p align="center">
+  <a href="https://github.com/BenjamimCYT?tab=followers">
+    <img src="https://img.shields.io/github/followers/BenjamimCYT?label=Followers&style=for-the-badge&logo=github&color=1E40AF&labelColor=0B1E3F" alt="Followers" />
+  </a>
+  <a href="https://github.com/BenjamimCYT?tab=repositories">
+    <img src="https://img.shields.io/github/stars/BenjamimCYT?label=Stars&style=for-the-badge&logo=starship&color=2563EB&labelColor=0B1E3F" alt="Stars" />
+  </a>
+  <a href="https://github.com/BenjamimCYT">
+    <img src="https://komarev.com/ghpvc/?username=BenjamimCYT&label=Profile%20Views&style=for-the-badge&color=3B82F6&labelColor=0B1E3F" alt="Profile Views" />
+  </a>
+</p>
+
+<br />
+
+<!-- ═══════════════════════════ ABOUT ME ═══════════════════════════ -->
+<h2 align="center">🧑‍💻 About Me</h2>
+
+<div align="center">
+<table>
+  <tr>
+    <td width="65%" valign="middle">
+      <p>👋 Hi! I'm <b>Benjamim Coelho</b>, 15 years old, born in <b>Rio de Janeiro</b> and living in the interior of <b>São Paulo, Brazil</b>.</p>
+      <p>💙 Passionate about <b>programming, cats, cars and games</b>.</p>
+      <p>🔭 Currently working on a <b>Stream Deck software</b></p>
+      <p>🌱 Learning <b>Java, JavaScript, CSS and HTML</b></p>
+      <p>💬 Ask me about <b>Games and Minecraft</b></p>
+      <p>⚡ Fun fact: <b>I love Minecraft and have a YouTube channel about it</b></p>
+      <p>⚽ Favorite team: <b>Flamengo</b> ❤️🖤</p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/l2QDWFrDXLgF8fwFG/giphy.gif" alt="Benjamim Coelho" width="100%" />
+    </td>
+  </tr>
+</table>
+</div>
+
+<br />
+
+<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,java,python&perline=8" alt="Languages" />
+  </a>
+  <br />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,windows&perline=8" alt="Tools" />
+  </a>
+</p>
+
+<br />
+
+<!-- ═══════════════════════════ GITHUB STATS ═══════════════════════════ -->
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=BenjamimCYT&background=06141b&border=253745&stroke=253745&ring=EC4899&fire=F472B6&currStreakNum=FFFFFF&sideNums=F9A8D4&currStreakLabel=EC4899&sideLabels=F472B6&dates=9CA3AF&border_radius=12" alt="GitHub Streak" width="80%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BenjamimCYT&bg_color=11212d&color=F9A8D4&line=EC4899&point=FFFFFF&area=true&area_color=253745&title_color=F472B6&hide_border=true&radius=12" alt="Activity Graph" width="95%" />
+</p>
+
+<br />
+
+<!-- ═══════════════════════════ CONTRIBUTION SNAKE ═══════════════════════════ -->
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<!--
+  ⚙️ Generated by the GitHub Action in .github/workflows/snake.yml
+  (Platane/snk → pushes the SVGs to the "output" branch every 12 hours).
+  Run it once manually: Actions → "Generate Snake" → Run workflow.
+-->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BenjamimCYT/BenjamimCYT/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BenjamimCYT/BenjamimCYT/output/github-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/BenjamimCYT/BenjamimCYT/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<br />
+
+<!-- ═══════════════════════════ CONNECT ═══════════════════════════ -->
+<h2 align="center">🤝 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.instagram.com/benja_coelho/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://discord.com/users/1267593056211701822" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://www.youtube.com/@B_Craft" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="mailto:benja.coelho16@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1E40AF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <i>“An adventurer in the world of programming.”</i>
+</p>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:1E40AF,100:06141b&height=130&section=footer&animation=twinkling" alt="Footer" width="100%" />
+</div>
