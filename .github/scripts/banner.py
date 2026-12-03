@@ -1,4 +1,4 @@
-"""Generate an animated synthwave profile banner with the user's avatar embedded.
+"""Generate an animated futuristic profile banner with the user's avatar embedded.
 
 Usage: python banner.py <username> <output.svg> [avatar_file]
 SVGs shown through <img> cannot load external images, so the avatar is
@@ -11,8 +11,7 @@ import urllib.request
 NAME = "Benjamim Coelho"
 SUBTITLE = "Developer  •  Gamer  •  Content Creator"
 W, H = 1200, 360
-HORIZON = 228
-FONT = "'Segoe UI Black', 'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+FONT = "'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif"
 
 
 def avatar_data(login, path=None):
@@ -25,120 +24,98 @@ def avatar_data(login, path=None):
     return f"data:{mime};base64,{base64.b64encode(raw).decode()}"
 
 
-def stars():
-    import random
-    rnd = random.Random(7)
+def dot_grid():
     out = []
-    for i in range(70):
-        x, y = rnd.uniform(0, W), rnd.uniform(0, HORIZON - 20)
-        r = rnd.choice([0.6, 0.8, 1.0, 1.4])
-        dur = rnd.uniform(2, 5)
-        out.append(
-            f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="#fff">'
-            f'<animate attributeName="opacity" values="0.2;1;0.2" dur="{dur:.1f}s" '
-            f'begin="{rnd.uniform(0, 4):.1f}s" repeatCount="indefinite"/></circle>'
-        )
-    return "\n".join(out)
-
-
-def grid():
-    out = []
-    vx = W * 0.5
-    # vertical lines converging to the vanishing point
-    for i in range(-24, 25):
-        x_bottom = vx + i * 90
-        out.append(f'<line x1="{vx + i * 6:.0f}" y1="{HORIZON}" x2="{x_bottom:.0f}" y2="{H}"/>')
-    # horizontal lines scrolling towards the viewer
-    for k in range(8):
-        begin = -k * 0.5
-        out.append(
-            f'<line x1="0" x2="{W}" y1="{HORIZON}" y2="{HORIZON}">'
-            f'<animate attributeName="y1" values="{HORIZON};{H + 10}" keyTimes="0;1" keySplines="0.55 0 1 1" calcMode="spline" dur="4s" begin="{begin}s" repeatCount="indefinite"/>'
-            f'<animate attributeName="y2" values="{HORIZON};{H + 10}" keyTimes="0;1" keySplines="0.55 0 1 1" calcMode="spline" dur="4s" begin="{begin}s" repeatCount="indefinite"/>'
-            f'<animate attributeName="stroke-opacity" values="0.2;1" dur="4s" begin="{begin}s" repeatCount="indefinite"/>'
-            "</line>"
-        )
-    return "\n".join(out)
+    for y in range(20, H, 24):
+        for x in range(20, W, 24):
+            out.append(f'<circle cx="{x}" cy="{y}" r="1"/>')
+    return "".join(out)
 
 
 def build(login, avatar):
-    sun_cx, sun_cy, sun_r = 1000, 175, 118
-    stripes = "".join(
-        f'<rect x="{sun_cx - sun_r}" y="{sun_cy + 10 + i * 18}" width="{sun_r * 2}" height="{3 + i * 2}" fill="#000"/>'
-        for i in range(6)
-    )
-    av = 150
-    ax, ay = sun_cx - av / 2, sun_cy - av / 2 - 12
+    cx, cy, av = 1000, 180, 168
+    r = av / 2
     return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <defs>
-  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#05010f"/>
-    <stop offset="0.55" stop-color="#1a0638"/>
-    <stop offset="1" stop-color="#4a0a5e"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#030b12"/>
+    <stop offset="0.6" stop-color="#06141b"/>
+    <stop offset="1" stop-color="#0b1f2e"/>
   </linearGradient>
-  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#2b0540"/>
-    <stop offset="1" stop-color="#05010f"/>
-  </linearGradient>
-  <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#ffd23f"/>
-    <stop offset="0.5" stop-color="#ff6b6b"/>
-    <stop offset="1" stop-color="#ff2e97"/>
-  </linearGradient>
+  <radialGradient id="orb" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#3B82F6" stop-opacity="0.45"/>
+    <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="fadeMask" cx="0.75" cy="0.5" r="0.8">
+    <stop offset="0" stop-color="#fff"/>
+    <stop offset="1" stop-color="#000"/>
+  </radialGradient>
+  <mask id="gridmask"><rect width="{W}" height="{H}" fill="url(#fadeMask)"/></mask>
   <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#ff4fd8"/>
-    <stop offset="0.5" stop-color="#b98cff"/>
-    <stop offset="1" stop-color="#4fc3ff"/>
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#93C5FD"/>
   </linearGradient>
-  <mask id="sunmask"><rect width="{W}" height="{H}" fill="#fff"/>{stripes.replace('fill="#000"', 'fill="#000"')}</mask>
-  <clipPath id="floorclip"><rect x="0" y="{HORIZON}" width="{W}" height="{H - HORIZON}"/></clipPath>
-  <clipPath id="avclip"><rect x="{ax}" y="{ay}" width="{av}" height="{av}" rx="18"/></clipPath>
+  <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#60A5FA" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#60A5FA" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="avclip"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath>
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-    <feGaussianBlur stdDeviation="4" result="b"/>
+    <feGaussianBlur stdDeviation="3" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
-  <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
-    <feGaussianBlur stdDeviation="14"/>
   </filter>
 </defs>
 <style>
-  .fade {{ animation: fade 1.2s ease-out both; }}
-  .fade2 {{ animation: fade 1.2s ease-out 0.4s both; }}
-  .float {{ animation: float 6s ease-in-out infinite; transform-box: fill-box; }}
-  @keyframes fade {{ from {{ opacity: 0; transform: translateY(12px); }} to {{ opacity: 1; transform: none; }} }}
-  @keyframes float {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-6px); }} }}
+  .fade {{ animation: fade 1s ease-out both; }}
+  .fade2 {{ animation: fade 1s ease-out 0.3s both; }}
+  .fade3 {{ animation: fade 1s ease-out 0.6s both; }}
+  .spin {{ animation: spin 14s linear infinite; transform-origin: {cx}px {cy}px; }}
+  .spinr {{ animation: spin 22s linear infinite reverse; transform-origin: {cx}px {cy}px; }}
+  .pulse {{ animation: pulse 2s ease-in-out infinite; }}
+  @keyframes fade {{ from {{ opacity: 0; transform: translateX(-12px); }} to {{ opacity: 1; transform: none; }} }}
+  @keyframes spin {{ to {{ transform: rotate(360deg); }} }}
+  @keyframes pulse {{ 0%,100% {{ opacity: 1; }} 50% {{ opacity: 0.3; }} }}
 </style>
 
-<rect width="{W}" height="{H}" fill="url(#sky)"/>
-<g>{stars()}</g>
+<rect width="{W}" height="{H}" fill="url(#bg)"/>
+<g fill="#3B82F6" opacity="0.22" mask="url(#gridmask)">{dot_grid()}</g>
+<circle cx="{cx}" cy="{cy}" r="230" fill="url(#orb)"/>
 
-<!-- sun -->
-<circle cx="{sun_cx}" cy="{sun_cy}" r="{sun_r + 20}" fill="#ff2e97" opacity="0.35" filter="url(#softglow)"/>
-<circle cx="{sun_cx}" cy="{sun_cy}" r="{sun_r}" fill="url(#sun)" mask="url(#sunmask)"/>
+<!-- scan line -->
+<rect x="0" y="0" width="{W}" height="1.5" fill="url(#scan)">
+  <animate attributeName="y" values="0;{H};0" dur="9s" repeatCount="indefinite"/>
+</rect>
 
-<!-- floor + grid -->
-<rect x="0" y="{HORIZON}" width="{W}" height="{H - HORIZON}" fill="url(#floor)"/>
-<g clip-path="url(#floorclip)" stroke="#ff2e97" stroke-width="1.6" filter="url(#glow)">
-{grid()}
+<!-- HUD corners -->
+<g stroke="#3B82F6" stroke-width="2" fill="none" opacity="0.7">
+  <path d="M24 56 V24 H56"/><path d="M{W-56} 24 H{W-24} V56"/>
+  <path d="M24 {H-56} V{H-24} H56"/><path d="M{W-56} {H-24} H{W-24} V{H-56}"/>
 </g>
-<line x1="0" y1="{HORIZON}" x2="{W}" y2="{HORIZON}" stroke="#ff7ae0" stroke-width="2.5" filter="url(#glow)"/>
 
-<!-- avatar -->
-<g class="float">
-  <rect x="{ax - 5}" y="{ay - 5}" width="{av + 10}" height="{av + 10}" rx="22" fill="#0b0221" stroke="#4fc3ff" stroke-width="3" filter="url(#glow)"/>
-  <image href="{avatar}" xlink:href="{avatar}" x="{ax}" y="{ay}" width="{av}" height="{av}" clip-path="url(#avclip)" preserveAspectRatio="xMidYMid slice"/>
+<!-- avatar with rotating rings -->
+<g class="spin" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)">
+  <circle cx="{cx}" cy="{cy}" r="{r + 16}" stroke-dasharray="120 60 30 60" />
 </g>
+<g class="spinr" fill="none" stroke="#253745" stroke-width="1.5">
+  <circle cx="{cx}" cy="{cy}" r="{r + 32}" stroke-dasharray="4 10"/>
+</g>
+<circle cx="{cx}" cy="{cy}" r="{r + 4}" fill="#06141b" stroke="#3B82F6" stroke-width="2"/>
+<image href="{avatar}" xlink:href="{avatar}" x="{cx - r}" y="{cy - r}" width="{av}" height="{av}" clip-path="url(#avclip)" preserveAspectRatio="xMidYMid slice"/>
 
 <!-- text -->
 <g class="fade">
-  <text x="70" y="140" font-family="{FONT}" font-size="76" font-weight="900" font-style="italic" fill="#ff2e97" opacity="0.55" filter="url(#softglow)">{NAME}</text>
-  <text x="70" y="140" font-family="{FONT}" font-size="76" font-weight="900" font-style="italic" fill="url(#name)" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1">{NAME}</text>
+  <text x="80" y="104" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="16" letter-spacing="4" fill="#60A5FA">&lt;/&gt;  HELLO WORLD</text>
 </g>
 <g class="fade2">
-  <rect x="72" y="160" width="430" height="2" fill="#4fc3ff" opacity="0.8"/>
-  <text x="72" y="192" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="1" fill="#e9d8ff">{SUBTITLE}</text>
+  <text x="76" y="178" font-family="{FONT}" font-size="72" font-weight="800" letter-spacing="-1" fill="url(#name)">{NAME}</text>
 </g>
-<text x="{W - 24}" y="{H - 16}" text-anchor="end" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="14" fill="#ffffff" opacity="0.7">github.com/{login}</text>
+<g class="fade3">
+  <rect x="80" y="202" width="64" height="3" rx="1.5" fill="#3B82F6"/>
+  <text x="80" y="246" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="1" fill="#C9D6E3">{SUBTITLE}</text>
+  <circle cx="86" cy="285" r="5" fill="#22C55E" class="pulse"/>
+  <text x="100" y="291" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" fill="#8B9BB4">online · github.com/{login}</text>
+</g>
 </svg>
 '''
 
