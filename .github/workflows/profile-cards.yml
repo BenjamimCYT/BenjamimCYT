@@ -19,12 +19,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate banner, stats and activity graph
+      - name: Generate stats and activity graph
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python3 .github/scripts/profile_cards.py "${{ github.repository_owner }}" dist
-          python3 .github/scripts/banner.py "${{ github.repository_owner }}" dist/banner.svg
+        run: python3 .github/scripts/profile_cards.py "${{ github.repository_owner }}" dist
 
       # Runs after the stats step: snk runs in Docker as root and would
       # otherwise create dist/ with permissions the runner user can't write to.

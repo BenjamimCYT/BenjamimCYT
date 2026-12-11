@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" fill="none">
+<defs>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+  <clipPath id="card"><rect x="1" y="1" width="998" height="228" rx="22"/></clipPath>
+  <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75">
+    <stop offset="0.4" stop-color="#070d14" stop-opacity="0"/>
+    <stop offset="1" stop-color="#070d14" stop-opacity="0.85"/>
+  </radialGradient>
+</defs>
+<style>
+  text { font-family: 'Inter', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+  .in { animation: in 1.1s cubic-bezier(.2,.7,.2,1) both; }
+  .in2 { animation: in 1.1s cubic-bezier(.2,.7,.2,1) .25s both; }
+  .in3 { animation: in 1.1s cubic-bezier(.2,.7,.2,1) .5s both; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="230" fill="#070d14"/>
+<circle cx="150" cy="200" r="150" fill="#2563EB" opacity="0.4" filter="url(#blur)"><animate attributeName="cx" values="150;230;150" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="200;160;200" dur="19.5s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="850" cy="40" r="160" fill="#4F46E5" opacity="0.4" filter="url(#blur)"><animate attributeName="cx" values="850;760;850" dur="18s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="40;80;40" dur="23.4s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="520" cy="230" r="120" fill="#06B6D4" opacity="0.25" filter="url(#blur)"><animate attributeName="cx" values="520;580;520" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="230;200;230" dur="16.9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<rect width="1000" height="230" fill="url(#vig)"/>
+<g class="in"><text x="500" y="62" text-anchor="middle" font-size="13" letter-spacing="6" fill="#7B8BA1">STACK</text></g>
+<g class="in2"><rect x="268.55" y="92" width="71" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="304" y="114" text-anchor="middle" font-size="15" fill="#A8B6C8">Java</text>
+<rect x="351.35" y="92" width="123" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="413" y="114" text-anchor="middle" font-size="15" fill="#A8B6C8">JavaScript</text>
+<rect x="486.35" y="92" width="88" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="530" y="114" text-anchor="middle" font-size="15" fill="#A8B6C8">Python</text>
+<rect x="586.55" y="92" width="71" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="622" y="114" text-anchor="middle" font-size="15" fill="#A8B6C8">HTML</text>
+<rect x="669.3499999999999" y="92" width="62" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="700" y="114" text-anchor="middle" font-size="15" fill="#A8B6C8">CSS</text></g>
+<g class="in3"><rect x="305.6" y="142" width="62" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="337" y="164" text-anchor="middle" font-size="15" fill="#A8B6C8">Git</text>
+<rect x="379.70000000000005" y="142" width="88" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="424" y="164" text-anchor="middle" font-size="15" fill="#A8B6C8">GitHub</text>
+<rect x="479.90000000000003" y="142" width="97" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="528" y="164" text-anchor="middle" font-size="15" fill="#A8B6C8">VS Code</text>
+<rect x="588.8000000000001" y="142" width="106" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.10"/><text x="642" y="164" text-anchor="middle" font-size="15" fill="#A8B6C8">IntelliJ</text></g>
+</g>
+<rect x="1" y="1" width="998" height="228" rx="22" stroke="#16232f" stroke-width="1.5"/>
+</svg>
