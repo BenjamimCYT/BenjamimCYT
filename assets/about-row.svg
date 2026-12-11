@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" fill="none">
+<svg x="0" y="0" width="660" height="250" viewBox="0 0 660 250"><defs>
+  <filter id="a-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="a-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+  <clipPath id="a-card"><rect x="1" y="1" width="658" height="248" rx="22"/></clipPath>
+  <radialGradient id="a-vig" cx="0.5" cy="0.5" r="0.75">
+    <stop offset="0.4" stop-color="#070d14" stop-opacity="0"/>
+    <stop offset="1" stop-color="#070d14" stop-opacity="0.85"/>
+  </radialGradient>
+</defs>
+<style>
+  text { font-family: 'Inter', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+  .in { animation: in 1.1s cubic-bezier(.2,.7,.2,1) both; }
+  .in2 { animation: in 1.1s cubic-bezier(.2,.7,.2,1) .25s both; }
+  .in3 { animation: in 1.1s cubic-bezier(.2,.7,.2,1) .5s both; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  
+</style>
+<g clip-path="url(#a-card)">
+<rect width="660" height="250" fill="#070d14"/>
+<circle cx="120" cy="220" r="150" fill="#2563EB" opacity="0.55" filter="url(#a-blur)"><animate attributeName="cx" values="120;180;120" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="220;180;220" dur="16.9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="520" cy="60" r="160" fill="#06B6D4" opacity="0.35" filter="url(#a-blur)"><animate attributeName="cx" values="520;460;520" dur="16s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="60;100;60" dur="20.8s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="600" cy="240" r="120" fill="#4F46E5" opacity="0.45" filter="url(#a-blur)"><animate attributeName="cx" values="600;560;600" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="240;210;240" dur="14.3s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<rect width="660" height="250" fill="url(#a-vig)"/><path d="M-40 120 C 120 102, 260 138, 420 120 S 640 102, 720 120" stroke="#60A5FA" stroke-opacity="0.10" stroke-width="1.2"><animate attributeName="d" values="M-40 120 C 120 102, 260 138, 420 120 S 640 102, 720 120;M-40 120 C 120 138, 260 102, 420 120 S 640 138, 720 120;M-40 120 C 120 102, 260 138, 420 120 S 640 102, 720 120" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></path>
+<path d="M-40 136 C 120 115, 260 157, 420 136 S 640 115, 720 136" stroke="#60A5FA" stroke-opacity="0.13" stroke-width="1.2"><animate attributeName="d" values="M-40 136 C 120 115, 260 157, 420 136 S 640 115, 720 136;M-40 136 C 120 157, 260 115, 420 136 S 640 157, 720 136;M-40 136 C 120 115, 260 157, 420 136 S 640 115, 720 136" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></path>
+<path d="M-40 152 C 120 128, 260 176, 420 152 S 640 128, 720 152" stroke="#60A5FA" stroke-opacity="0.16" stroke-width="1.2"><animate attributeName="d" values="M-40 152 C 120 128, 260 176, 420 152 S 640 128, 720 152;M-40 152 C 120 176, 260 128, 420 152 S 640 176, 720 152;M-40 152 C 120 128, 260 176, 420 152 S 640 128, 720 152" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></path>
+<path d="M-40 168 C 120 141, 260 195, 420 168 S 640 141, 720 168" stroke="#60A5FA" stroke-opacity="0.19" stroke-width="1.2"><animate attributeName="d" values="M-40 168 C 120 141, 260 195, 420 168 S 640 141, 720 168;M-40 168 C 120 195, 260 141, 420 168 S 640 195, 720 168;M-40 168 C 120 141, 260 195, 420 168 S 640 141, 720 168" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></path>
+<path d="M-40 184 C 120 154, 260 214, 420 184 S 640 154, 720 184" stroke="#60A5FA" stroke-opacity="0.22" stroke-width="1.2"><animate attributeName="d" values="M-40 184 C 120 154, 260 214, 420 184 S 640 154, 720 184;M-40 184 C 120 214, 260 154, 420 184 S 640 214, 720 184;M-40 184 C 120 154, 260 214, 420 184 S 640 154, 720 184" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></path>
+<path d="M-40 200 C 120 167, 260 233, 420 200 S 640 167, 720 200" stroke="#60A5FA" stroke-opacity="0.25" stroke-width="1.2"><animate attributeName="d" values="M-40 200 C 120 167, 260 233, 420 200 S 640 167, 720 200;M-40 200 C 120 233, 260 167, 420 200 S 640 233, 720 200;M-40 200 C 120 167, 260 233, 420 200 S 640 167, 720 200" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></path>
+<path d="M-40 216 C 120 180, 260 252, 420 216 S 640 180, 720 216" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="1.2"><animate attributeName="d" values="M-40 216 C 120 180, 260 252, 420 216 S 640 180, 720 216;M-40 216 C 120 252, 260 180, 420 216 S 640 252, 720 216;M-40 216 C 120 180, 260 252, 420 216 S 640 180, 720 216" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></path>
+<g class="in"><text x="40" y="78" font-size="13" letter-spacing="4" fill="#7B8BA1">ABOUT</text></g>
+<g class="in2">
+  <text x="40" y="122" font-size="32" font-weight="700" fill="#F1F5F9">Building cool stuff,</text>
+  <text x="40" y="160" font-size="32" font-weight="700" fill="#F1F5F9">one line at a time.</text>
+</g>
+<g class="in3">
+  <text class="mono" x="40" y="200" font-size="14" fill="#93C5FD">&gt; building a stream deck software<tspan class="blink">_</tspan></text>
+</g>
+</g>
+<rect x="1" y="1" width="658" height="248" rx="22" stroke="#16232f" stroke-width="1.5"/>
+</svg>
+<svg x="680" y="0" width="320" height="115" viewBox="0 0 320 115"><defs>
+  <filter id="l-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="l-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+  <clipPath id="l-card"><rect x="1" y="1" width="318" height="113" rx="22"/></clipPath>
+  <radialGradient id="l-vig" cx="0.5" cy="0.5" r="0.75">
+    <stop offset="0.4" stop-color="#070d14" stop-opacity="0"/>
+    <stop offset="1" stop-color="#070d14" stop-opacity="0.85"/>
+  </radialGradient>
+</defs>
+<style>
+  text { font-family: 'Inter', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+  .in { animation: in 1.1s cubic-bezier(.2,.7,.2,1) both; }
+  .in2 { animation: in 1.1s cubic-bezier(.2,.7,.2,1) .25s both; }
+  .in3 { animation: in 1.1s cubic-bezier(.2,.7,.2,1) .5s both; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  
+</style>
+<g clip-path="url(#l-card)">
+<rect width="320" height="115" fill="#070d14"/>
+<circle cx="60" cy="90" r="90" fill="#4F46E5" opacity="0.6" filter="url(#l-blur)"><animate attributeName="cx" values="60;100;60" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="90;70;90" dur="13.0s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="260" cy="30" r="90" fill="#06B6D4" opacity="0.5" filter="url(#l-blur)"><animate attributeName="cx" values="260;220;260" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="30;50;30" dur="15.6s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<rect width="320" height="115" fill="url(#l-vig)"/><line x1="0" y1="0" x2="0" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="16" y1="0" x2="16" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="32" y1="0" x2="32" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="48" y1="0" x2="48" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="64" y1="0" x2="64" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="80" y1="0" x2="80" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="96" y1="0" x2="96" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="112" y1="0" x2="112" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="128" y1="0" x2="128" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="144" y1="0" x2="144" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="160" y1="0" x2="160" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="176" y1="0" x2="176" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="192" y1="0" x2="192" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="208" y1="0" x2="208" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="224" y1="0" x2="224" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="240" y1="0" x2="240" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="256" y1="0" x2="256" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="272" y1="0" x2="272" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="288" y1="0" x2="288" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="304" y1="0" x2="304" y2="115" stroke="#ffffff" stroke-opacity="0.04"/>
+<g class="in"><g transform="translate(160 48)">
+  <circle r="22" fill="#1E40AF" stroke="#93C5FD" stroke-width="2"/>
+  <circle r="14" fill="#0B1220" stroke="#60A5FA" stroke-width="2"/>
+  <circle r="6" fill="#60A5FA"><animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/></circle>
+</g></g>
+<g class="in2"><text x="160" y="92" text-anchor="middle" font-size="12" letter-spacing="4" fill="#C7D2E0">ALWAYS LEARNING</text></g>
+</g>
+<rect x="1" y="1" width="318" height="113" rx="22" stroke="#16232f" stroke-width="1.5"/>
+</svg>
+<svg x="680" y="135" width="320" height="115" viewBox="0 0 320 115"><defs>
+  <filter id="c-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+  <filter id="c-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+  <clipPath id="c-card"><rect x="1" y="1" width="318" height="113" rx="22"/></clipPath>
+  <radialGradient id="c-vig" cx="0.5" cy="0.5" r="0.75">
+    <stop offset="0.4" stop-color="#070d14" stop-opacity="0"/>
+    <stop offset="1" stop-color="#070d14" stop-opacity="0.85"/>
+  </radialGradient>
+</defs>
+<style>
+  text { font-family: 'Inter', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+  .in { animation: in 1.1s cubic-bezier(.2,.7,.2,1) both; }
+  .in2 { animation: in 1.1s cubic-bezier(.2,.7,.2,1) .25s both; }
+  .in3 { animation: in 1.1s cubic-bezier(.2,.7,.2,1) .5s both; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { 50% { opacity: 0; } }
+  
+</style>
+<g clip-path="url(#c-card)">
+<rect width="320" height="115" fill="#070d14"/>
+<circle cx="60" cy="90" r="90" fill="#2563EB" opacity="0.6" filter="url(#c-blur)"><animate attributeName="cx" values="60;100;60" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="90;70;90" dur="13.0s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="260" cy="30" r="90" fill="#0EA5E9" opacity="0.5" filter="url(#c-blur)"><animate attributeName="cx" values="260;220;260" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" values="30;50;30" dur="15.6s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<rect width="320" height="115" fill="url(#c-vig)"/><line x1="0" y1="0" x2="0" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="16" y1="0" x2="16" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="32" y1="0" x2="32" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="48" y1="0" x2="48" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="64" y1="0" x2="64" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="80" y1="0" x2="80" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="96" y1="0" x2="96" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="112" y1="0" x2="112" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="128" y1="0" x2="128" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="144" y1="0" x2="144" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="160" y1="0" x2="160" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="176" y1="0" x2="176" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="192" y1="0" x2="192" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="208" y1="0" x2="208" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="224" y1="0" x2="224" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="240" y1="0" x2="240" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="256" y1="0" x2="256" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="272" y1="0" x2="272" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="288" y1="0" x2="288" y2="115" stroke="#ffffff" stroke-opacity="0.04"/><line x1="304" y1="0" x2="304" y2="115" stroke="#ffffff" stroke-opacity="0.04"/>
+<g class="in"><g transform="translate(160 48)">
+  <animateTransform attributeName="transform" type="translate" values="160 48;160 44;160 48" dur="3s" repeatCount="indefinite"/>
+  <path d="M0 -22 L20 -11 L0 0 L-20 -11 Z" fill="#60A5FA"/>
+  <path d="M-20 -11 L0 0 L0 23 L-20 12 Z" fill="#1D4ED8"/>
+  <path d="M20 -11 L0 0 L0 23 L20 12 Z" fill="#2563EB"/>
+</g></g>
+<g class="in2"><text x="160" y="92" text-anchor="middle" font-size="12" letter-spacing="4" fill="#C7D2E0">MINECRAFT CREATOR</text></g>
+</g>
+<rect x="1" y="1" width="318" height="113" rx="22" stroke="#16232f" stroke-width="1.5"/>
+</svg>
+</svg>
