@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+<rect x="0.5" y="0.5" width="494" height="194" rx="12" fill="#06141b" stroke="#253745"/>
+<text x="25" y="36" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="18" font-weight="600" fill="#3B82F6">Benjamim Coelho's GitHub Stats</text>
+<circle cx="31" cy="65" r="4" fill="#3B82F6"/>
+<text x="45" y="70" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" fill="#E6EDF3">Total Stars:</text>
+<text x="250" y="70" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" font-weight="700" fill="#93C5FD">3</text>
+<circle cx="31" cy="87" r="4" fill="#3B82F6"/>
+<text x="45" y="92" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" fill="#E6EDF3">Commits (last year):</text>
+<text x="250" y="92" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" font-weight="700" fill="#93C5FD">64</text>
+<circle cx="31" cy="109" r="4" fill="#3B82F6"/>
+<text x="45" y="114" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" fill="#E6EDF3">Pull Requests:</text>
+<text x="250" y="114" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" font-weight="700" fill="#93C5FD">7</text>
+<circle cx="31" cy="131" r="4" fill="#3B82F6"/>
+<text x="45" y="136" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" fill="#E6EDF3">Issues:</text>
+<text x="250" y="136" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" font-weight="700" fill="#93C5FD">0</text>
+<circle cx="31" cy="153" r="4" fill="#3B82F6"/>
+<text x="45" y="158" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" fill="#E6EDF3">Public Repositories:</text>
+<text x="250" y="158" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" font-weight="700" fill="#93C5FD">12</text>
+<circle cx="31" cy="175" r="4" fill="#3B82F6"/>
+<text x="45" y="180" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" fill="#E6EDF3">Followers:</text>
+<text x="250" y="180" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="14" font-weight="700" fill="#93C5FD">2</text>
+<circle cx="405" cy="105" r="48" fill="none" stroke="#253745" stroke-width="7"/>
+<circle cx="405" cy="105" r="48" fill="none" stroke="#3B82F6" stroke-width="7" stroke-linecap="round"/>
+<text x="405" y="107" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="22" font-weight="700" fill="#E6EDF3">84</text>
+<text x="405" y="125" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="10" fill="#8B9BB4">contributions</text>
+</svg>
