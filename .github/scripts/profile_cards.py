@@ -9,9 +9,9 @@ import os
 import sys
 import urllib.request
 
-BG, PANEL, GRID = "#06141b", "#11212d", "#253745"
-BLUE, BLUE_LIGHT, BLUE_DARK = "#3B82F6", "#93C5FD", "#1E40AF"
-TEXT, MUTED = "#E6EDF3", "#8B9BB4"
+BG, GRID = "#10244A", "#24468F"
+BLUE, BLUE_LIGHT, BLUE_DARK = "#6FA3FF", "#9CCBFF", "#1549D6"
+TEXT, MUTED = "#F2F7FF", "#BCD3F7"
 FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif"
 
 QUERY = """
