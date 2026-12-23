@@ -40,7 +40,7 @@
 <h2 align="center">🛠️ Languages and tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" alt="HTML, CSS, JavaScript, Python, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,cs,python,git,github,vscode" alt="HTML, CSS, JavaScript, C#, Python, Git, GitHub and VS Code" />
 </p>
 
 <h2 align="center">📊 GitHub stats</h2>
