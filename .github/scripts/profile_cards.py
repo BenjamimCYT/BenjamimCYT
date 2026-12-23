@@ -1,4 +1,4 @@
-"""Generate blue profile SVG cards (stats + activity graph) from the GitHub GraphQL API.
+"""Generate blue profile SVG cards (stats, languages, quote, activity graph) from the GitHub GraphQL API.
 
 Usage: python profile_cards.py <username> <output_dir>
 Needs GITHUB_TOKEN in the environment.
@@ -9,9 +9,9 @@ import os
 import sys
 import urllib.request
 
-BG, GRID = "#10244A", "#24468F"
-BLUE, BLUE_LIGHT, BLUE_DARK = "#6FA3FF", "#9CCBFF", "#1549D6"
-TEXT, MUTED = "#F2F7FF", "#BCD3F7"
+BG, PANEL, GRID = "#06141b", "#11212d", "#253745"
+BLUE, BLUE_LIGHT, BLUE_DARK = "#3B82F6", "#93C5FD", "#1E40AF"
+TEXT, MUTED = "#E6EDF3", "#8B9BB4"
 FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif"
 
 QUERY = """
@@ -21,7 +21,12 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
     followers { totalCount }
     repositories(ownerAffiliations: OWNER, first: 100, isFork: false) {
       totalCount
-      nodes { stargazerCount }
+      nodes {
+        stargazerCount
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+          edges { size node { name } }
+        }
+      }
     }
     contributionsCollection(from: $from, to: $to) {
       totalCommitContributions
@@ -35,6 +40,18 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
   }
 }
 """
+
+
+# Languages left out of the card.
+HIDDEN_LANGUAGES = {"Java"}
+LANGUAGE_COLORS = ["#3B82F6", "#93C5FD", "#1D4ED8", "#FFD27A", "#5B7DB8"]
+# One per day, in turn.
+QUOTES = [
+    (["Talk is cheap.", "Show me the code."], "Linus Torvalds"),
+    (["Simplicity is prerequisite", "for reliability."], "Edsger W. Dijkstra"),
+    (["Premature optimization is", "the root of all evil."], "Donald Knuth"),
+    (["Programs must be written for", "people to read, and only", "incidentally for machines", "to execute."], "Abelson and Sussman"),
+]
 
 
 def fetch(login):
@@ -101,6 +118,47 @@ def stats_svg(user, login):
     return "\n".join(out)
 
 
+def card(w, h, body):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="{FONT}">'
+            f'<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="12" fill="{BG}" stroke="{GRID}"/>{body}</svg>')
+
+
+def languages_svg(user):
+    sizes = {}
+    for repo in user["repositories"]["nodes"]:
+        for edge in (repo.get("languages") or {}).get("edges", []):
+            name = edge["node"]["name"]
+            if name not in HIDDEN_LANGUAGES:
+                sizes[name] = sizes.get(name, 0) + edge["size"]
+    top = sorted(sizes.items(), key=lambda kv: -kv[1])[:5]
+    body = [f'<text x="25" y="36" font-size="18" font-weight="600" fill="{BLUE}">Most used languages</text>']
+    if not top:
+        body.append(f'<text x="25" y="80" font-size="14" fill="{MUTED}">No code in public repositories yet.</text>')
+        return card(495, 195, "".join(body))
+    total, x = sum(sizes.values()), 25.0
+    body.append('<clipPath id="bar"><rect x="25" y="56" width="445" height="12" rx="6"/></clipPath>'
+                f'<rect x="25" y="56" width="445" height="12" rx="6" fill="{GRID}"/><g clip-path="url(#bar)">')
+    for (_, size), color in zip(top, LANGUAGE_COLORS):
+        w = 445 * size / total
+        body.append(f'<rect x="{x:.1f}" y="56" width="{w:.1f}" height="12" fill="{color}"/>')
+        x += w
+    body.append("</g>")
+    for i, ((name, size), color) in enumerate(zip(top, LANGUAGE_COLORS)):
+        cx, cy = 31 + i % 2 * 225, 98 + i // 2 * 30
+        body.append(f'<circle cx="{cx}" cy="{cy}" r="5" fill="{color}"/><text x="{cx + 14}" y="{cy + 5}" font-size="14" fill="{TEXT}">'
+                    f'{esc(name)} <tspan fill="{MUTED}">{100 * size / total:.1f}%</tspan></text>')
+    return card(495, 195, "".join(body))
+
+
+def quote_svg(day):
+    lines, author = QUOTES[day.toordinal() % len(QUOTES)]
+    y = 97.5 - (len(lines) * 26 + 30) / 2 + 20
+    body = [f'<text x="247.5" y="{y + i * 26:.0f}" text-anchor="middle" font-size="19" font-weight="600" fill="{TEXT}">{esc(line)}</text>'
+            for i, line in enumerate(lines)]
+    body.append(f'<text x="247.5" y="{y + len(lines) * 26 + 8:.0f}" text-anchor="middle" font-size="14" fill="{BLUE_LIGHT}">{author}</text>')
+    return card(495, 195, "".join(body))
+
+
 def activity_svg(user, login, days=31):
     all_days = [d for wk in user["contributionsCollection"]["contributionCalendar"]["weeks"]
                 for d in wk["contributionDays"]]
@@ -151,6 +209,10 @@ def main():
     os.makedirs(outdir, exist_ok=True)
     with open(os.path.join(outdir, "stats.svg"), "w") as f:
         f.write(stats_svg(user, login))
+    with open(os.path.join(outdir, "languages.svg"), "w") as f:
+        f.write(languages_svg(user))
+    with open(os.path.join(outdir, "quote.svg"), "w") as f:
+        f.write(quote_svg(dt.date.today()))
     with open(os.path.join(outdir, "activity-graph.svg"), "w") as f:
         f.write(activity_svg(user, login))
 
